@@ -8,7 +8,7 @@ Textile
 |   | [  ] Subpart of the Ecosystem |
 | Supported platforms  | [X] Windows|
 |   | [ ] Mac |
-|   | [ ] Linux |
+|   | !https://github.com/robertladwig/wikitest/blob/master/whitesquare.PNG! Linux |
 | Programming Language  | Fortran90  |
 | Still maintained | [ ] Yes, by: ______________ [ ] No  |
 | Most recent version  | 0.9a |
