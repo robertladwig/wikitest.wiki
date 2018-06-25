@@ -1,4 +1,4 @@
-"Home":https://github.com/robertladwig/wikitest/wiki //
-Project Definition //
-Team //
+"Home":https://github.com/robertladwig/wikitest/wiki 
+Project Definition 
+Team 
 "Models":https://github.com/robertladwig/wikitest/wiki/Models
