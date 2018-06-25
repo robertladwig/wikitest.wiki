@@ -1,0 +1,43 @@
+Textile
+
+|_\2. General Information|
+|{width:200px}. Acronym of the model | EFLM   |
+| Full name of the model| Example Fantastic Lake Model |
+|Type of the model | [ ] Hydrodynamic |
+|   | [X] Whole Ecosystem|
+|   | [  ] Subpart of the Ecosystem |
+| Supported platforms  | [X] Windows|
+|   | [ ] Mac |
+|   | [ ] Linux |
+| Programming Language  | Fortran90  |
+| Still maintained | [ ] Yes, by: ______________ [ ] No  |
+| Most recent version  | 0.9a |
+|_\2. Model structure  |
+| [ ] Needs compilation | [  ] Executablaes are available |
+| [ ] 0D  [ ] 1D | [  ] 2D (horizontal)  [ ] 2D vertical  [ ] 3D |
+| [ ] Lagrangian  [ ] Eulerian | [  ] Other: ______________ |
+| [ ] Mass balance included | |
+
+
+Markdown 
+
+| General Information  |  |
+| ------------- | ------------- |
+|Acronym of the model | EFLM  |
+| Full name of the model  | Example Fantastic Lake Model  |
+| Type of the model  | [ ] Hydrodynamic |
+|   | [X] Whole Ecosystem|
+|   | [***] Subpart of the Ecosystem |
+| Supported platforms  | [X] Windows|
+|   | [ ] Mac |
+|   | [ ] Linux |
+| Programming Language  | Fortran90  |
+| Still maintained | [ ] Yes, by: ______________ [ ] No  |
+| Most recent version  | 0.9a |
+| **Model structure**  |  |
+| [ ] Needs compilation | [  ] Executablaes are available |
+| [ ] 0D  [ ] 1D | [  ] 2D (horizontal)  [ ] 2D vertical  [ ] 3D |
+| [ ] Lagrangian  [ ] Eulerian | [  ] Other: ______________ |
+| [ ] Mass balance included | |
+
+
